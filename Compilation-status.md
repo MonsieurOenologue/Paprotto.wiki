@@ -4,9 +4,16 @@ ___
 ## PASSED :   
 - Fa, FaG  
 - FSM  
-- RegisterG  
+- RegisterG
+- MuxALU
+- MuxProc
+- ShiftRegG  
 
 ## FAILED :  
-- Paprotto  
-- ShiftReg, ShiftRegG  
+- Paprotto    
 - ALU  
+
+## NOT YET TESTED : 
+- IRegister
+- subNbits
+- minNbits
