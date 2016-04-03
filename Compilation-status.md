@@ -2,18 +2,12 @@ Compilation status of the project :
 ___
 
 ## PASSED :   
-- Fa, FaG  
-- FSM  
-- RegisterG
-- MuxALU
-- MuxProc
-- ShiftRegG  
+
+All components
 
 ## FAILED :  
-- Paprotto    
-- ALU  
+
 
 ## NOT YET TESTED : 
-- IRegister
-- subNbits
-- minNbits
+
+Processor behavior on FPGA
